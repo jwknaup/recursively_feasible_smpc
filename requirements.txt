@@ -1,0 +1,5 @@
+numpy>=1.20
+scipy>=1.7
+matplotlib>=3.4
+polytope>=0.2.3
+Mosek>=10.0

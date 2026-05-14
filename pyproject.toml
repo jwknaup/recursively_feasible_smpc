@@ -1,0 +1,49 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "recursively-feasible-smpc"
+version = "1.0.0"
+description = "Recursively feasible stochastic MPC for affine time-varying linear systems with unbounded disturbances (companion code for Knaup & Tsiotras, Automatica 2026)."
+readme = "README.md"
+requires-python = ">=3.8"
+license = { file = "LICENSE" }
+authors = [
+    { name = "Jacob W. Knaup", email = "jknaup@code19.ai" },
+    { name = "Panagiotis Tsiotras", email = "tsiotras@gatech.edu" },
+]
+keywords = [
+    "stochastic MPC",
+    "model predictive control",
+    "covariance steering",
+    "recursive feasibility",
+    "linear time-varying systems",
+    "chance constraints",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Topic :: Scientific/Engineering",
+]
+dependencies = [
+    "numpy>=1.20",
+    "scipy>=1.7",
+    "matplotlib>=3.4",
+    "polytope>=0.2.3",
+    "Mosek>=10.0",
+]
+
+[project.urls]
+Paper = "https://doi.org/10.1016/j.automatica.2026.112957"
+
+[tool.setuptools]
+py-modules = [
+    "recursive_feasibility_ltv_system",
+    "compute_terminal_constraints",
+    "terminal_const_cs_solver",
+]

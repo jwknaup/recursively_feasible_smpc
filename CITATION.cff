@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the accompanying paper."
+title: "Recursively feasible stochastic model predictive control for time-varying linear systems subject to unbounded disturbances"
+type: software
+authors:
+  - family-names: "Knaup"
+    given-names: "Jacob W."
+    affiliation: "Georgia Institute of Technology"
+    email: "jknaup@code19.ai"
+  - family-names: "Tsiotras"
+    given-names: "Panagiotis"
+    affiliation: "Georgia Institute of Technology"
+    email: "tsiotras@gatech.edu"
+license: MIT
+preferred-citation:
+  type: article
+  title: "Recursively feasible stochastic model predictive control for time-varying linear systems subject to unbounded disturbances"
+  authors:
+    - family-names: "Knaup"
+      given-names: "Jacob W."
+    - family-names: "Tsiotras"
+      given-names: "Panagiotis"
+  journal: "Automatica"
+  volume: 190
+  start: 112957
+  year: 2026
+  publisher:
+    name: "Elsevier"
+  doi: "10.1016/j.automatica.2026.112957"
+  issn: "0005-1098"
